@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2019",
+    "module": "CommonJS",
+    "strict": true,
+    "esModuleInterop": true,
+    "moduleResolution": "node",
+    "outDir": "dist",
+    "types": ["node", "jest"],
+    "baseUrl": "./src",
+  },
+  "include": ["src"],
+  "exclude": ["dist"]
+}
